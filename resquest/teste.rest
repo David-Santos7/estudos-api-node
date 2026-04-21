@@ -1,0 +1,61 @@
+### Endpoint GET /api/produtos
+GET http://localhost:3000/api/produtos
+
+HTTP/1.1 200 OK
+Content-Type: application/json
+Date: Wed, 06 Nov 2024 08:01:52 GMT
+Connection: close
+Content-Length: 79
+    
+[    
+  {    
+    "id": 1,
+    "nome": "Produto A",
+    "preco": 50
+  },
+  {   
+    "id": 2,
+    "nome": "Produto B",
+    "preco": 30
+  }
+]
+
+### Endpoint PUT /api/produtos/{id}
+PUT http://localhost:3000/api/produtos/1
+Content-Type: application/json
+    
+{
+      "nome": "Produto Atualizado",
+      "preco": 60.0
+}   
+
+HTTP/1.1 200 OK
+Content-Type: application/json
+Date: Wed, 06 Nov 2024 08:10:18 GMT
+Connection: close
+Content-Length: 90
+    
+{
+    
+      "message": "Produto atualizado",
+      "produto": {
+    
+        "nome": "Produto Atualizado",
+        "preco": 60,
+        "id": 1
+      }
+}
+
+## Endpoint DELETE /api/produtos/{id} DELETE http://localhost:3000/api/produtos/1
+
+HTTP/1.1 200 OK
+Content-Type: application/json
+Date: Wed, 06 Nov 2024 08:14:56 GMT
+Connection: close
+Content-Length: 39
+    
+{
+    
+      "message": "Produto com ID 1 deletado"
+}
+    

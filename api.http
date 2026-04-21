@@ -1,0 +1,14 @@
+### Request 1 - Listar Produtos
+GET http://localhost:3000/produtos
+Accept: application/json
+
+### Request 2 - Cadastrar Novo Produto
+POST http://localhost:3000/produtos
+Content-Type: application/json
+
+{
+  "nome": "Bolo de Chocolate",
+  "descricao": "Bolo recheado com brigadeiro artesanal",
+  "preco": 45.90,
+  "categoria": "doces"
+}
